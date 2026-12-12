@@ -46,7 +46,6 @@ Alongside my studies, I supervise escalations at **IO Solutions**, supporting Ro
 ## Recognition
 
 - **Best Innovative Project** at university for the warehouse vision application, built in a two-person team at an event with approximately 300 participants.
-- **2nd in the Licence d’Excellence AI cohort**, with Mention Bien.
 
 ## Connect
 
