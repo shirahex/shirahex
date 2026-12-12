@@ -2,6 +2,8 @@
 
 **AI and data science developer, Casablanca.** I build machine learning systems that ship as software people can use: agent workflows that explain their decisions, retrieval over legal and biomedical text, computer vision and molecular models.
 
+**[Portfolio](https://shirahex.github.io/marouane-daouki-portfolio/)** · [LinkedIn](https://www.linkedin.com/in/daouki-marouane/) · [Email](mailto:daoukimarouane@gmail.com)
+
 I’m completing a **Master of Excellence in Artificial Intelligence at Hassan II University, Casablanca**. My earlier training in IT systems and networks shapes how I approach APIs, infrastructure and deployment.
 
 ## Featured: AgentForge
@@ -48,6 +50,6 @@ Alongside my studies, I supervise escalations at **IO Solutions**, supporting Ro
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/daouki-marouane/) · [Email](mailto:daoukimarouane@gmail.com)
+[Portfolio](https://shirahex.github.io/marouane-daouki-portfolio/) · [LinkedIn](https://www.linkedin.com/in/daouki-marouane/) · [Email](mailto:daoukimarouane@gmail.com)
 
 Interested in exchanging ideas about AI, data science and software development.
